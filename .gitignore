@@ -1,0 +1,30 @@
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Kullanıcı belgeleri ve yerel çalışma verileri (GitHub'a gönderilmez)
+belgeler/*
+!belgeler/.gitkeep
+veri/*
+!veri/.gitkeep
+
+# Ortam ve geçici dosyalar
+.env
+.env.*
+*.log
+*.tmp
+
+# IDE ve işletim sistemi dosyaları
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
